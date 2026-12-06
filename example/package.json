@@ -10,7 +10,7 @@
 		"verify": "tsx verify-build.js"
 	},
 	"devDependencies": {
-		"@babel/core": "^7.28.5",
+		"@babel/core": "^7.29.17",
 		"babel-loader": "^10.0.0",
 		"chunks-webpack-plugin": "../",
 		"css-loader": "^7.1.2",
